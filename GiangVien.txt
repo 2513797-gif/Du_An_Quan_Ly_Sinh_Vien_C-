@@ -1,0 +1,50 @@
+GV001|Bui Xuan Huong|Nam|22/3/1980|Da Lat|CNTT|Bo mon CNTT|Tien si
+GV002|Vu Hoang Anh|Nam|15/10/1980|Da Lat|CNTT|Bo mon CNTT|Tien si
+GV003|Dang Ngoc An|Nam|5/6/1980|Da Lat|Kinh Te|Bo mon Kinh Te|Tien si
+GV004|Hoang Thi Khoa|Nu|9/7/1980|Da Lat|CNTT|Bo mon CNTT|Tien si
+GV005|Le Hoang Minh|Nam|23/12/1980|Da Lat|Kinh Te|Bo mon Kinh Te|Tien si
+GV006|Vu Hoang Dung|Nam|16/5/1980|Da Lat|Ngoai Ngu|Bo mon Ngoai Ngu|Thac si
+GV007|Le Hoang An|Nam|18/12/1980|Da Lat|Kinh Te|Bo mon Kinh Te|Thac si
+GV008|Dang Ngoc Minh|Nam|26/2/1980|Da Lat|CNTT|Bo mon CNTT|Giao su
+GV009|Vu Hoang Binh|Nam|5/4/1980|Da Lat|Kinh Te|Bo mon Kinh Te|Giao su
+GV010|Bui Xuan Tuan|Nam|14/5/1980|Da Lat|CNTT|Bo mon CNTT|Giao su
+GV011|Vu Hoang Binh|Nam|22/11/1980|Da Lat|Kinh Te|Bo mon Kinh Te|Giao su
+GV012|Tran Thi Vy|Nu|21/7/1980|Da Lat|Ngoai Ngu|Bo mon Ngoai Ngu|Tien si
+GV013|Le Hoang An|Nam|28/8/1980|Da Lat|Kinh Te|Bo mon Kinh Te|Tien si
+GV014|Nguyen Van Khoa|Nam|27/2/1980|Da Lat|CNTT|Bo mon CNTT|Giao su
+GV015|Le Hoang Tuan|Nam|4/2/1980|Da Lat|Ngoai Ngu|Bo mon Ngoai Ngu|Tien si
+GV016|Hoang Thi Em|Nu|22/11/1980|Da Lat|CNTT|Bo mon CNTT|Tien si
+GV017|Tran Thi Ha|Nu|13/10/1980|Da Lat|Ngoai Ngu|Bo mon Ngoai Ngu|Thac si
+GV018|Nguyen Van Dung|Nam|4/5/1980|Da Lat|Kinh Te|Bo mon Kinh Te|Tien si
+GV019|Hoang Thi An|Nu|10/5/1980|Da Lat|Ngoai Ngu|Bo mon Ngoai Ngu|Thac si
+GV020|Pham Minh Lan|Nam|20/2/1980|Da Lat|Ngoai Ngu|Bo mon Ngoai Ngu|Tien si
+GV021|Dang Ngoc Tuan|Nam|19/3/1980|Da Lat|Ngoai Ngu|Bo mon Ngoai Ngu|Giao su
+GV022|Vu Hoang Minh|Nam|27/2/1980|Da Lat|CNTT|Bo mon CNTT|Giao su
+GV023|Pham Minh Anh|Nam|23/5/1980|Da Lat|CNTT|Bo mon CNTT|Tien si
+GV024|Pham Minh Tuan|Nam|3/11/1980|Da Lat|Ngoai Ngu|Bo mon Ngoai Ngu|Giao su
+GV025|Bui Xuan Binh|Nam|16/2/1980|Da Lat|Kinh Te|Bo mon Kinh Te|Tien si
+GV026|Vu Hoang Tuan|Nam|16/4/1980|Da Lat|CNTT|Bo mon CNTT|Giao su
+GV027|Hoang Thi Tuan|Nu|15/1/1980|Da Lat|Kinh Te|Bo mon Kinh Te|Tien si
+GV028|Hoang Thi Cuong|Nu|6/9/1980|Da Lat|Ngoai Ngu|Bo mon Ngoai Ngu|Thac si
+GV029|Tran Thi Tuan|Nu|3/12/1980|Da Lat|CNTT|Bo mon CNTT|Thac si
+GV030|Pham Minh Vy|Nam|7/10/1980|Da Lat|CNTT|Bo mon CNTT|Tien si
+GV031|Nguyen Van Ha|Nam|4/12/1980|Da Lat|CNTT|Bo mon CNTT|Tien si
+GV032|Le Hoang Phuc|Nam|13/9/1980|Da Lat|CNTT|Bo mon CNTT|Thac si
+GV033|Le Hoang Binh|Nam|13/4/1980|Da Lat|Ngoai Ngu|Bo mon Ngoai Ngu|Tien si
+GV034|Pham Minh Vy|Nam|10/2/1980|Da Lat|CNTT|Bo mon CNTT|Giao su
+GV035|Dang Ngoc Em|Nam|10/8/1980|Da Lat|Kinh Te|Bo mon Kinh Te|Giao su
+GV036|Pham Minh Anh|Nam|18/1/1980|Da Lat|Kinh Te|Bo mon Kinh Te|Thac si
+GV037|Dang Ngoc Huong|Nam|6/3/1980|Da Lat|CNTT|Bo mon CNTT|Thac si
+GV038|Nguyen Van Dung|Nam|13/11/1980|Da Lat|Kinh Te|Bo mon Kinh Te|Giao su
+GV039|Hoang Thi Vy|Nu|17/3/1980|Da Lat|CNTT|Bo mon CNTT|Tien si
+GV040|Dang Ngoc Vy|Nam|6/10/1980|Da Lat|Kinh Te|Bo mon Kinh Te|Tien si
+GV041|Hoang Thi Cuong|Nu|24/11/1980|Da Lat|Kinh Te|Bo mon Kinh Te|Thac si
+GV042|Pham Minh Lan|Nam|20/8/1980|Da Lat|Kinh Te|Bo mon Kinh Te|Thac si
+GV043|Vu Hoang Phuc|Nam|25/9/1980|Da Lat|Ngoai Ngu|Bo mon Ngoai Ngu|Giao su
+GV044|Dang Ngoc Vy|Nam|3/7/1980|Da Lat|CNTT|Bo mon CNTT|Tien si
+GV045|Tran Thi Vy|Nu|1/10/1980|Da Lat|CNTT|Bo mon CNTT|Tien si
+GV046|Bui Xuan An|Nam|21/1/1980|Da Lat|Kinh Te|Bo mon Kinh Te|Giao su
+GV047|Pham Minh Em|Nam|7/7/1980|Da Lat|Kinh Te|Bo mon Kinh Te|Tien si
+GV048|Le Hoang Huong|Nam|10/10/1980|Da Lat|Kinh Te|Bo mon Kinh Te|Tien si
+GV049|Le Hoang Huong|Nam|23/2/1980|Da Lat|CNTT|Bo mon CNTT|Giao su
+GV050|Hoang Thi Vy|Nu|1/11/1980|Da Lat|Kinh Te|Bo mon Kinh Te|Tien si

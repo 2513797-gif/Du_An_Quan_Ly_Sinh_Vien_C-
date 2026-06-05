@@ -1,0 +1,200 @@
+SV001|Le Hoang Tuan|Nam|27/11/2006|Da Lat|CNTT|CNK47|Khoa hoc du lieu|0
+SV002|Le Hoang Tuan|Nam|22/12/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV003|Dang Ngoc Binh|Nam|3/10/2006|Da Lat|CNTT|CNK47|Khoa hoc du lieu|0
+SV004|Pham Minh Khoa|Nam|5/6/2006|Da Lat|CNTT|CNK47|An toan thong tin|0
+SV005|Nguyen Van Cuong|Nam|10/11/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Trung|0
+SV006|Pham Minh Phuc|Nam|21/5/2006|Da Lat|Kinh Te|KiK47|Ke toan|0
+SV007|Le Hoang Minh|Nam|3/6/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV008|Pham Minh Phuc|Nam|3/10/2006|Da Lat|Kinh Te|KiK47|Tai chinh ngan hang|0
+SV009|Bui Xuan Minh|Nam|13/10/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Anh|0
+SV010|Nguyen Van Phuc|Nam|8/11/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV011|Vu Hoang Lan|Nam|18/5/2006|Da Lat|Kinh Te|KiK47|Tai chinh ngan hang|0
+SV012|Tran Thi Anh|Nu|21/12/2006|Da Lat|Kinh Te|KiK47|Quan tri kinh doanh|0
+SV013|Hoang Thi Huong|Nu|17/12/2006|Da Lat|CNTT|CNK47|An toan thong tin|0
+SV014|Vu Hoang Phuc|Nam|26/6/2006|Da Lat|Kinh Te|KiK47|Ke toan|0
+SV015|Le Hoang Dung|Nam|13/10/2006|Da Lat|Kinh Te|KiK47|Quan tri kinh doanh|0
+SV016|Dang Ngoc An|Nam|21/10/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Anh|0
+SV017|Nguyen Van An|Nam|16/10/2006|Da Lat|CNTT|CNK47|Khoa hoc du lieu|0
+SV018|Tran Thi An|Nu|2/5/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Han|0
+SV019|Pham Minh Huong|Nam|5/2/2006|Da Lat|Kinh Te|KiK47|Ke toan|0
+SV020|Le Hoang Anh|Nam|13/7/2006|Da Lat|CNTT|CNK47|An toan thong tin|0
+SV021|Vu Hoang Tuan|Nam|6/3/2006|Da Lat|CNTT|CNK47|An toan thong tin|0
+SV022|Le Hoang Ha|Nam|8/5/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Trung|0
+SV023|Bui Xuan Anh|Nam|21/5/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Han|0
+SV024|Hoang Thi Phuc|Nu|22/10/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Anh|0
+SV025|Nguyen Van Tuan|Nam|8/6/2006|Da Lat|Kinh Te|KiK47|Tai chinh ngan hang|0
+SV026|Tran Thi Huong|Nu|19/2/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV027|Dang Ngoc Binh|Nam|3/6/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV028|Nguyen Van Ha|Nam|14/10/2006|Da Lat|CNTT|CNK47|Khoa hoc du lieu|0
+SV029|Bui Xuan Minh|Nam|5/8/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV030|Nguyen Van Em|Nam|3/3/2006|Da Lat|CNTT|CNK47|An toan thong tin|0
+SV031|Hoang Thi Phuc|Nu|22/9/2006|Da Lat|CNTT|CNK47|An toan thong tin|0
+SV032|Le Hoang Dung|Nam|25/6/2006|Da Lat|Kinh Te|KiK47|Ke toan|0
+SV033|Tran Thi Ha|Nu|15/9/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Anh|0
+SV034|Le Hoang Ha|Nam|3/3/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Han|0
+SV035|Bui Xuan Lan|Nam|15/6/2006|Da Lat|Kinh Te|KiK47|Ke toan|0
+SV036|Dang Ngoc Binh|Nam|21/4/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV037|Tran Thi Tuan|Nu|25/4/2006|Da Lat|Kinh Te|KiK47|Ke toan|0
+SV038|Le Hoang Phuc|Nam|14/8/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV039|Nguyen Van Khoa|Nam|2/9/2006|Da Lat|Kinh Te|KiK47|Quan tri kinh doanh|0
+SV040|Le Hoang Em|Nam|28/4/2006|Da Lat|CNTT|CNK47|An toan thong tin|0
+SV041|Bui Xuan Phuc|Nam|17/10/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Trung|0
+SV042|Nguyen Van Lan|Nam|4/2/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Trung|0
+SV043|Tran Thi Anh|Nu|15/1/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV044|Nguyen Van Tuan|Nam|6/5/2006|Da Lat|CNTT|CNK47|Khoa hoc du lieu|0
+SV045|Dang Ngoc Dung|Nam|25/1/2006|Da Lat|CNTT|CNK47|Khoa hoc du lieu|0
+SV046|Tran Thi Khoa|Nu|23/11/2006|Da Lat|CNTT|CNK47|Khoa hoc du lieu|0
+SV047|Tran Thi Cuong|Nu|16/8/2006|Da Lat|Kinh Te|KiK47|Tai chinh ngan hang|0
+SV048|Dang Ngoc Tuan|Nam|18/8/2006|Da Lat|CNTT|CNK47|Khoa hoc du lieu|0
+SV049|Hoang Thi Anh|Nu|27/4/2006|Da Lat|Kinh Te|KiK47|Ke toan|0
+SV050|Hoang Thi Em|Nu|24/10/2006|Da Lat|Kinh Te|KiK47|Ke toan|0
+SV051|Nguyen Van Khoa|Nam|1/4/2006|Da Lat|Kinh Te|KiK47|Quan tri kinh doanh|0
+SV052|Bui Xuan Vy|Nam|24/6/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV053|Nguyen Van An|Nam|19/7/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Anh|0
+SV054|Tran Thi Dung|Nu|26/6/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Han|0
+SV055|Vu Hoang Huong|Nam|13/5/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Han|0
+SV056|Le Hoang Tuan|Nam|27/4/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Han|0
+SV057|Hoang Thi Huong|Nu|23/5/2006|Da Lat|CNTT|CNK47|Khoa hoc du lieu|0
+SV058|Dang Ngoc Binh|Nam|1/11/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV059|Dang Ngoc Lan|Nam|13/7/2006|Da Lat|Kinh Te|KiK47|Ke toan|0
+SV060|Tran Thi Cuong|Nu|15/7/2006|Da Lat|CNTT|CNK47|An toan thong tin|0
+SV061|Tran Thi Em|Nu|20/12/2006|Da Lat|Kinh Te|KiK47|Quan tri kinh doanh|0
+SV062|Dang Ngoc Binh|Nam|10/10/2006|Da Lat|CNTT|CNK47|Khoa hoc du lieu|0
+SV063|Vu Hoang Dung|Nam|1/7/2006|Da Lat|Kinh Te|KiK47|Tai chinh ngan hang|0
+SV064|Tran Thi Cuong|Nu|21/12/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV065|Pham Minh An|Nam|13/2/2006|Da Lat|CNTT|CNK47|Khoa hoc du lieu|0
+SV066|Pham Minh Em|Nam|19/6/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Trung|0
+SV067|Bui Xuan Huong|Nam|27/12/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV068|Dang Ngoc An|Nam|24/7/2006|Da Lat|Kinh Te|KiK47|Quan tri kinh doanh|0
+SV069|Bui Xuan Em|Nam|9/8/2006|Da Lat|Kinh Te|KiK47|Tai chinh ngan hang|0
+SV070|Le Hoang Huong|Nam|10/4/2006|Da Lat|Kinh Te|KiK47|Ke toan|0
+SV071|Vu Hoang Binh|Nam|22/10/2006|Da Lat|Kinh Te|KiK47|Tai chinh ngan hang|0
+SV072|Dang Ngoc An|Nam|12/10/2006|Da Lat|CNTT|CNK47|An toan thong tin|0
+SV073|Le Hoang Phuc|Nam|2/12/2006|Da Lat|CNTT|CNK47|An toan thong tin|0
+SV074|Tran Thi Dung|Nu|14/5/2006|Da Lat|Kinh Te|KiK47|Tai chinh ngan hang|0
+SV075|Hoang Thi Binh|Nu|26/4/2006|Da Lat|CNTT|CNK47|An toan thong tin|0
+SV076|Pham Minh Minh|Nam|15/9/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV077|Le Hoang Anh|Nam|26/5/2006|Da Lat|CNTT|CNK47|Khoa hoc du lieu|0
+SV078|Bui Xuan Cuong|Nam|28/12/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV079|Bui Xuan Lan|Nam|17/7/2006|Da Lat|CNTT|CNK47|An toan thong tin|0
+SV080|Vu Hoang Khoa|Nam|18/2/2006|Da Lat|CNTT|CNK47|An toan thong tin|0
+SV081|Hoang Thi Dung|Nu|8/3/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Han|0
+SV082|Pham Minh Khoa|Nam|10/4/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Anh|0
+SV083|Vu Hoang Ha|Nam|6/3/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Anh|0
+SV084|Le Hoang Anh|Nam|3/1/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Trung|0
+SV085|Dang Ngoc Anh|Nam|14/2/2006|Da Lat|Kinh Te|KiK47|Tai chinh ngan hang|0
+SV086|Le Hoang Phuc|Nam|28/4/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV087|Nguyen Van Binh|Nam|13/3/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV088|Hoang Thi Phuc|Nu|27/6/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV089|Dang Ngoc Anh|Nam|26/10/2006|Da Lat|CNTT|CNK47|Khoa hoc du lieu|0
+SV090|Vu Hoang Dung|Nam|25/11/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Anh|0
+SV091|Dang Ngoc Phuc|Nam|12/3/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Trung|0
+SV092|Bui Xuan Cuong|Nam|7/8/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Han|0
+SV093|Bui Xuan Huong|Nam|23/3/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV094|Hoang Thi An|Nu|1/9/2006|Da Lat|Kinh Te|KiK47|Quan tri kinh doanh|0
+SV095|Le Hoang Dung|Nam|2/4/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Anh|0
+SV096|Hoang Thi Cuong|Nu|17/2/2006|Da Lat|CNTT|CNK47|Khoa hoc du lieu|0
+SV097|Tran Thi Em|Nu|16/12/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Anh|0
+SV098|Dang Ngoc Huong|Nam|22/2/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Trung|0
+SV099|Bui Xuan Cuong|Nam|4/8/2006|Da Lat|Kinh Te|KiK47|Quan tri kinh doanh|0
+SV100|Pham Minh Em|Nam|6/6/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Trung|0
+SV101|Bui Xuan Anh|Nam|22/10/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Anh|0
+SV102|Pham Minh Minh|Nam|9/4/2006|Da Lat|Kinh Te|KiK47|Quan tri kinh doanh|0
+SV103|Nguyen Van An|Nam|23/9/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Anh|0
+SV104|Bui Xuan Lan|Nam|19/5/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Anh|0
+SV105|Nguyen Van An|Nam|16/8/2006|Da Lat|Kinh Te|KiK47|Ke toan|0
+SV106|Vu Hoang Minh|Nam|5/3/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV107|Tran Thi Tuan|Nu|2/1/2006|Da Lat|CNTT|CNK47|An toan thong tin|0
+SV108|Vu Hoang An|Nam|14/11/2006|Da Lat|Kinh Te|KiK47|Tai chinh ngan hang|0
+SV109|Tran Thi Lan|Nu|8/6/2006|Da Lat|Kinh Te|KiK47|Tai chinh ngan hang|0
+SV110|Bui Xuan Binh|Nam|16/1/2006|Da Lat|Kinh Te|KiK47|Ke toan|0
+SV111|Hoang Thi Binh|Nu|22/5/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Trung|0
+SV112|Dang Ngoc Lan|Nam|5/9/2006|Da Lat|Kinh Te|KiK47|Tai chinh ngan hang|0
+SV113|Nguyen Van Dung|Nam|5/9/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Anh|0
+SV114|Le Hoang Binh|Nam|23/10/2006|Da Lat|Kinh Te|KiK47|Tai chinh ngan hang|0
+SV115|Bui Xuan Em|Nam|4/4/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Han|0
+SV116|Le Hoang Huong|Nam|24/4/2006|Da Lat|Kinh Te|KiK47|Quan tri kinh doanh|0
+SV117|Nguyen Van Tuan|Nam|25/11/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Han|0
+SV118|Vu Hoang An|Nam|17/2/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Trung|0
+SV119|Vu Hoang Anh|Nam|27/11/2006|Da Lat|CNTT|CNK47|Khoa hoc du lieu|0
+SV120|Hoang Thi Anh|Nu|26/1/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Anh|0
+SV121|Le Hoang Ha|Nam|7/2/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV122|Pham Minh Em|Nam|9/9/2006|Da Lat|Kinh Te|KiK47|Tai chinh ngan hang|0
+SV123|Hoang Thi Cuong|Nu|12/1/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Anh|0
+SV124|Le Hoang Huong|Nam|14/1/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV125|Nguyen Van Huong|Nam|8/3/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Anh|0
+SV126|Hoang Thi Em|Nu|15/8/2006|Da Lat|Kinh Te|KiK47|Ke toan|0
+SV127|Nguyen Van Cuong|Nam|24/3/2006|Da Lat|Kinh Te|KiK47|Quan tri kinh doanh|0
+SV128|Bui Xuan Anh|Nam|11/1/2006|Da Lat|Kinh Te|KiK47|Tai chinh ngan hang|0
+SV129|Le Hoang Khoa|Nam|8/5/2006|Da Lat|Kinh Te|KiK47|Tai chinh ngan hang|0
+SV130|Tran Thi Lan|Nu|13/6/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Anh|0
+SV131|Hoang Thi Khoa|Nu|15/7/2006|Da Lat|CNTT|CNK47|An toan thong tin|0
+SV132|Dang Ngoc Ha|Nam|15/2/2006|Da Lat|CNTT|CNK47|An toan thong tin|0
+SV133|Le Hoang Cuong|Nam|12/10/2006|Da Lat|Kinh Te|KiK47|Tai chinh ngan hang|0
+SV134|Hoang Thi Dung|Nu|16/12/2006|Da Lat|Kinh Te|KiK47|Tai chinh ngan hang|0
+SV135|Pham Minh Cuong|Nam|25/10/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Trung|0
+SV136|Dang Ngoc Khoa|Nam|10/7/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Han|0
+SV137|Le Hoang Minh|Nam|15/3/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Han|0
+SV138|Nguyen Van An|Nam|6/7/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV139|Pham Minh Cuong|Nam|11/8/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Han|0
+SV140|Le Hoang Vy|Nam|26/4/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Trung|0
+SV141|Pham Minh Binh|Nam|28/2/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV142|Bui Xuan Binh|Nam|4/6/2006|Da Lat|CNTT|CNK47|An toan thong tin|0
+SV143|Le Hoang Vy|Nam|9/5/2006|Da Lat|Kinh Te|KiK47|Quan tri kinh doanh|0
+SV144|Dang Ngoc Huong|Nam|8/11/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV145|Dang Ngoc An|Nam|20/1/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV146|Le Hoang Minh|Nam|4/4/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Anh|0
+SV147|Tran Thi Huong|Nu|11/8/2006|Da Lat|CNTT|CNK47|Khoa hoc du lieu|0
+SV148|Bui Xuan Ha|Nam|1/7/2006|Da Lat|Kinh Te|KiK47|Ke toan|0
+SV149|Hoang Thi Phuc|Nu|14/2/2006|Da Lat|Kinh Te|KiK47|Quan tri kinh doanh|0
+SV150|Dang Ngoc Cuong|Nam|25/5/2006|Da Lat|CNTT|CNK47|An toan thong tin|0
+SV151|Bui Xuan Lan|Nam|6/6/2006|Da Lat|Kinh Te|KiK47|Quan tri kinh doanh|0
+SV152|Pham Minh Anh|Nam|20/12/2006|Da Lat|CNTT|CNK47|Khoa hoc du lieu|0
+SV153|Tran Thi Minh|Nu|13/12/2006|Da Lat|CNTT|CNK47|Khoa hoc du lieu|0
+SV154|Pham Minh Huong|Nam|28/10/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV155|Pham Minh Em|Nam|6/2/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV156|Le Hoang Phuc|Nam|25/7/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Han|0
+SV157|Vu Hoang Cuong|Nam|23/10/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV158|Dang Ngoc Minh|Nam|16/7/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Anh|0
+SV159|Vu Hoang Huong|Nam|4/4/2006|Da Lat|Kinh Te|KiK47|Ke toan|0
+SV160|Hoang Thi Ha|Nu|1/12/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Anh|0
+SV161|Hoang Thi Lan|Nu|21/9/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Han|0
+SV162|Dang Ngoc Em|Nam|11/3/2006|Da Lat|Kinh Te|KiK47|Quan tri kinh doanh|0
+SV163|Pham Minh Vy|Nam|3/4/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Trung|0
+SV164|Dang Ngoc Dung|Nam|23/1/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Trung|0
+SV165|Tran Thi An|Nu|24/12/2006|Da Lat|Kinh Te|KiK47|Tai chinh ngan hang|0
+SV166|Nguyen Van Minh|Nam|18/4/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV167|Dang Ngoc Dung|Nam|5/10/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Anh|0
+SV168|Le Hoang Vy|Nam|28/11/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Han|0
+SV169|Bui Xuan Lan|Nam|28/12/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV170|Hoang Thi Minh|Nu|3/2/2006|Da Lat|CNTT|CNK47|Khoa hoc du lieu|0
+SV171|Hoang Thi Em|Nu|6/10/2006|Da Lat|Kinh Te|KiK47|Quan tri kinh doanh|0
+SV172|Hoang Thi Huong|Nu|8/1/2006|Da Lat|CNTT|CNK47|An toan thong tin|0
+SV173|Tran Thi Lan|Nu|9/4/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Han|0
+SV174|Tran Thi Huong|Nu|10/7/2006|Da Lat|Kinh Te|KiK47|Tai chinh ngan hang|0
+SV175|Dang Ngoc Em|Nam|25/11/2006|Da Lat|Kinh Te|KiK47|Tai chinh ngan hang|0
+SV176|Vu Hoang Ha|Nam|9/3/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Han|0
+SV177|Nguyen Van Huong|Nam|8/4/2006|Da Lat|Kinh Te|KiK47|Quan tri kinh doanh|0
+SV178|Vu Hoang Minh|Nam|23/11/2006|Da Lat|CNTT|CNK47|Khoa hoc du lieu|0
+SV179|Pham Minh Tuan|Nam|8/2/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Han|0
+SV180|Le Hoang Binh|Nam|17/7/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Trung|0
+SV181|Dang Ngoc Phuc|Nam|24/8/2006|Da Lat|CNTT|CNK47|An toan thong tin|0
+SV182|Pham Minh Vy|Nam|9/11/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV183|Tran Thi Khoa|Nu|27/11/2006|Da Lat|CNTT|CNK47|An toan thong tin|0
+SV184|Hoang Thi Dung|Nu|5/7/2006|Da Lat|CNTT|CNK47|Khoa hoc du lieu|0
+SV185|Pham Minh Anh|Nam|24/7/2006|Da Lat|Kinh Te|KiK47|Quan tri kinh doanh|0
+SV186|Hoang Thi An|Nu|26/11/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Trung|0
+SV187|Tran Thi Minh|Nu|17/5/2006|Da Lat|CNTT|CNK47|Cong nghe phan mem|0
+SV188|Nguyen Van Binh|Nam|15/4/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Trung|0
+SV189|Pham Minh Anh|Nam|18/7/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Han|0
+SV190|Nguyen Van Tuan|Nam|16/7/2006|Da Lat|Kinh Te|KiK47|Tai chinh ngan hang|0
+SV191|Nguyen Van Dung|Nam|21/7/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Han|0
+SV192|Tran Thi An|Nu|15/7/2006|Da Lat|Kinh Te|KiK47|Quan tri kinh doanh|0
+SV193|Hoang Thi Khoa|Nu|28/6/2006|Da Lat|Kinh Te|KiK47|Tai chinh ngan hang|0
+SV194|Vu Hoang Khoa|Nam|20/3/2006|Da Lat|CNTT|CNK47|Khoa hoc du lieu|0
+SV195|Tran Thi Huong|Nu|9/3/2006|Da Lat|Kinh Te|KiK47|Quan tri kinh doanh|0
+SV196|Pham Minh Lan|Nam|19/1/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Trung|0
+SV197|Pham Minh Cuong|Nam|21/1/2006|Da Lat|CNTT|CNK47|Khoa hoc du lieu|0
+SV198|Hoang Thi Em|Nu|27/9/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Anh|0
+SV199|Bui Xuan Binh|Nam|22/4/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Trung|0
+SV200|Pham Minh Phuc|Nam|5/6/2006|Da Lat|Ngoai Ngu|NgK47|Ngon ngu Trung|0
